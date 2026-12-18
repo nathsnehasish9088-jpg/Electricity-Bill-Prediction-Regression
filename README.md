@@ -20,4 +20,3 @@ Estimating utility costs accurately helps households budget effectively and iden
 1. Open the `.ipynb` notebook in Google Colab or Jupyter Notebook.
 2. Upload the dataset to your runtime environment.
 3. Run all cells sequentially to reproduce the analysis and predictions.
-4. 
